@@ -22,7 +22,7 @@ import (
 	"log"
 	"os"
 
-	"github.com/unidoc/freetype/raster"
+	"github.com/unitechio/freetype/raster"
 	"golang.org/x/image/math/fixed"
 )
 
